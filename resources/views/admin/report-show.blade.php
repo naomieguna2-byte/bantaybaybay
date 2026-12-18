@@ -63,7 +63,7 @@
             @endforeach
         </select>
 
-        <label>Remarks</label>
+        <label>Actions</label>
         <textarea name="remarks" placeholder="Enter verification remarks...">{{ old('remarks', $report->remarks) }}</textarea>
 
         <div class="vf-btns">
